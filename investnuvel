@@ -1,0 +1,192 @@
+export default function NuvelCarsWebsite() {
+  return (
+    <div className="min-h-screen bg-black text-white font-sans">
+      {/* Hero Section */}
+      <section className="relative flex flex-col items-center justify-center text-center px-6 py-32 bg-gradient-to-b from-black to-zinc-900">
+        <h1 className="text-6xl md:text-7xl font-bold tracking-wide mb-6">
+          NUVEL CARS
+        </h1>
+        <p className="text-xl md:text-2xl max-w-3xl text-zinc-300 mb-10">
+          Invest in the future of Tunisian automotive innovation.
+          Futuristic vehicles, smart technology, and modern mobility.
+        </p>
+
+        <div className="flex gap-6 flex-wrap justify-center">
+          <button className="px-8 py-4 rounded-2xl bg-white text-black font-semibold text-lg hover:scale-105 transition-all">
+            Invest Now
+          </button>
+
+          <button className="px-8 py-4 rounded-2xl border border-white text-white font-semibold text-lg hover:bg-white hover:text-black transition-all">
+            Become a Partner
+          </button>
+        </div>
+      </section>
+
+      {/* About */}
+      <section className="px-8 md:px-24 py-24 bg-zinc-950">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+          <div>
+            <h2 className="text-4xl font-bold mb-6">About Nuvel Cars</h2>
+            <p className="text-zinc-300 text-lg leading-8 mb-6">
+              Nuvel Cars is a Tunisian automotive startup project focused on
+              building futuristic smart vehicles combining modern luxury,
+              intelligent software systems, and next-generation mobility.
+            </p>
+
+            <p className="text-zinc-300 text-lg leading-8">
+              Our mission is to create innovative transportation solutions with
+              smart dashboards, AI integration, advanced camera systems, and
+              premium automotive experiences.
+            </p>
+          </div>
+
+          <div className="bg-zinc-900 rounded-3xl p-10 shadow-2xl border border-zinc-800">
+            <h3 className="text-3xl font-semibold mb-8">Core Technologies</h3>
+
+            <ul className="space-y-5 text-lg text-zinc-300">
+              <li>• Smart Digital Cockpit</li>
+              <li>• Electric Vehicle Concepts</li>
+              <li>• 360° Camera Systems</li>
+              <li>• AI Driving Assistance</li>
+              <li>• Intelligent Navigation</li>
+              <li>• Futuristic Interior Design</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* Investment */}
+      <section className="px-8 md:px-24 py-24 bg-black">
+        <div className="max-w-6xl mx-auto text-center mb-20">
+          <h2 className="text-5xl font-bold mb-8">Investment Opportunity</h2>
+          <p className="text-zinc-400 text-xl max-w-4xl mx-auto leading-9">
+            We are opening early investment opportunities for visionary
+            investors who want to participate in the future of smart mobility
+            and automotive innovation in Tunisia.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-10 max-w-7xl mx-auto">
+          <div className="bg-zinc-900 p-10 rounded-3xl border border-zinc-800 hover:scale-105 transition-all">
+            <h3 className="text-3xl font-bold mb-5">Prototype Development</h3>
+            <p className="text-zinc-300 leading-8 text-lg">
+              Funding will help develop vehicle prototypes and advanced smart
+              dashboard systems.
+            </p>
+          </div>
+
+          <div className="bg-zinc-900 p-10 rounded-3xl border border-zinc-800 hover:scale-105 transition-all">
+            <h3 className="text-3xl font-bold mb-5">Technology Research</h3>
+            <p className="text-zinc-300 leading-8 text-lg">
+              Support engineering research, software integration, and modern
+              automotive innovation.
+            </p>
+          </div>
+
+          <div className="bg-zinc-900 p-10 rounded-3xl border border-zinc-800 hover:scale-105 transition-all">
+            <h3 className="text-3xl font-bold mb-5">Global Expansion</h3>
+            <p className="text-zinc-300 leading-8 text-lg">
+              Help Nuvel Cars expand internationally and represent Tunisian
+              innovation worldwide.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Future Projects */}
+      <section className="px-8 md:px-24 py-24 bg-zinc-950">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-5xl font-bold text-center mb-20">
+            Future Projects
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-12">
+            <div className="bg-black rounded-3xl p-12 border border-zinc-800 shadow-2xl">
+              <h3 className="text-4xl font-bold mb-6">Nuvel Volt</h3>
+              <p className="text-zinc-300 text-lg leading-8 mb-8">
+                A futuristic electric vehicle concept with intelligent cockpit
+                systems, luxury interiors, and advanced smart technology.
+              </p>
+
+              <ul className="space-y-4 text-zinc-400 text-lg">
+                <li>• Full Touchscreen Interface</li>
+                <li>• AI Driving Systems</li>
+                <li>• Modern Electric Platform</li>
+                <li>• Smart Safety Features</li>
+              </ul>
+            </div>
+
+            <div className="bg-black rounded-3xl p-12 border border-zinc-800 shadow-2xl">
+              <h3 className="text-4xl font-bold mb-6">Nuvel Drive OS</h3>
+              <p className="text-zinc-300 text-lg leading-8 mb-8">
+                A custom automotive operating system designed for entertainment,
+                navigation, diagnostics, and intelligent vehicle management.
+              </p>
+
+              <ul className="space-y-4 text-zinc-400 text-lg">
+                <li>• Real-Time Monitoring</li>
+                <li>• Navigation Integration</li>
+                <li>• Voice Assistant</li>
+                <li>• Advanced Camera Controls</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section className="px-8 md:px-24 py-24 bg-black">
+        <div className="max-w-5xl mx-auto bg-zinc-900 rounded-3xl p-14 border border-zinc-800 shadow-2xl">
+          <h2 className="text-5xl font-bold text-center mb-12">
+            Contact Investors
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-12">
+            <div>
+              <h3 className="text-3xl font-semibold mb-8">
+                Become a Partner Today
+              </h3>
+
+              <div className="space-y-6 text-xl text-zinc-300">
+                <p>📞 99500974</p>
+                <p>📞 22517343</p>
+                <p>📧 nuvel.cars@gmail.com</p>
+              </div>
+            </div>
+
+            <form className="space-y-6">
+              <input
+                type="text"
+                placeholder="Your Name"
+                className="w-full p-4 rounded-2xl bg-black border border-zinc-700 text-white"
+              />
+
+              <input
+                type="email"
+                placeholder="Your Email"
+                className="w-full p-4 rounded-2xl bg-black border border-zinc-700 text-white"
+              />
+
+              <textarea
+                placeholder="Investment Message"
+                rows="5"
+                className="w-full p-4 rounded-2xl bg-black border border-zinc-700 text-white"
+              ></textarea>
+
+              <button className="w-full py-4 rounded-2xl bg-white text-black font-bold text-lg hover:scale-105 transition-all">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="py-10 text-center border-t border-zinc-800 bg-black">
+        <p className="text-zinc-500 text-lg">
+          © 2026 Nuvel Cars — Tunisian Automotive Innovation
+        </p>
+      </footer>
+    </div>
+  );
+}
